@@ -9,6 +9,7 @@ Contents
 data/: Folder containing all datasets used in the experiments.
 model/: Contains the code for the FTR (Flow Through Reactor) model.
 MCMC/: Contains scripts for conducting Markov Chain Monte Carlo (MCMC) tests.
+snake_fitting/: MATLAB code and data for smoothing the measured effluent concentrations and calculating their time derivatives ("snake fitting"); see snake_fitting/README.md.
 Prerequisites
 Ensure that you have both "R" and "RStudio" installed on your device. Additionally, several R packages are required. Please install and configure these packages before attempting to run any of the code provided.
 
